@@ -1,0 +1,139 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Dashboard - Stage Prod{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">
+        <i class="fas fa-tachometer-alt"></i> Tableau de Bord
+    </h1>
+</div>
+
+<div class="row">
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card border-left-primary shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                            Employés
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">0</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-users fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card border-left-success shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                            Freelances
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">0</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-user-tie fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card border-left-info shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                            Événements
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">0</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-calendar-alt fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-xl-3 col-md-6 mb-4">
+        <div class="card border-left-warning shadow h-100 py-2">
+            <div class="card-body">
+                <div class="row no-gutters align-items-center">
+                    <div class="col mr-2">
+                        <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                            Matériels
+                        </div>
+                        <div class="h5 mb-0 font-weight-bold text-gray-800">0</div>
+                    </div>
+                    <div class="col-auto">
+                        <i class="fas fa-tools fa-2x text-gray-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">
+                    <i class="fas fa-bolt"></i> Actions Rapides
+                </h6>
+            </div>
+            <div class="card-body">
+                <div class="list-group">
+                    <a href="{% url "employes:liste" %}" class="list-group-item list-group-item-action">
+                        <i class="fas fa-user-plus me-2"></i> Ajouter un employé
+                    </a>
+                    <a href="{% url "freelances:liste" %}" class="list-group-item list-group-item-action">
+                        <i class="fas fa-user-tie me-2"></i> Ajouter un freelance
+                    </a>
+                    <a href="{% url "plannings:liste" %}" class="list-group-item list-group-item-action">
+                        <i class="fas fa-calendar-plus me-2"></i> Créer un événement
+                    </a>
+                    <a href="{% url "demandes:liste" %}" class="list-group-item list-group-item-action">
+                        <i class="fas fa-clipboard-list me-2"></i> Nouvelle demande
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">
+                    <i class="fas fa-info-circle"></i> À propos
+                </h6>
+            </div>
+            <div class="card-body">
+                <h5>Stage Prod Platform</h5>
+                <p>Plateforme de gestion pour la production événementielle.</p>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check text-success me-2"></i> Gestion des employés permanents</li>
+                    <li><i class="fas fa-check text-success me-2"></i> Gestion des prestataires freelance</li>
+                    <li><i class="fas fa-check text-success me-2"></i> Planning des événements</li>
+                    <li><i class="fas fa-check text-success me-2"></i> Gestion du matériel</li>
+                    <li><i class="fas fa-check text-success me-2"></i> Demandes et missions</li>
+                </ul>
+                <hr>
+                <p class="text-muted">
+                    <i class="fas fa-cog"></i> Version: 1.0.0 | 
+                    <i class="fas fa-calendar"></i> 2026
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
